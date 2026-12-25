@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Página de login</title>
+    <link rel="stylesheet" href="css/login.css">
+  </head>
+  <body>
+    <img src="imagens/images.jpg" alt="">
+    <img src="imagens/images (1).jpg" alt="" >
+    <img src="imagens/images (2).jpg" alt="">
+    <img src="imagens/images (3).jpg" alt="">
+    <fieldset>
+
+      <h1>Seja bem-vindo</h1>
+      <p>Faça sua Conta e vem Fazer história no Futebol</p>
+      <h2>Criar conta</h2>
+      <form>
+        <label>Nome</label>
+        <input type="text" name="nome" id="nome" placeholder="Nome completo" required>
+   <label>Senha</label>
+
+<input type="password" id="senha">
+
+<button type="button" id="btnSenha" onclick="mostrarSenha()">
+    Mostrar
+</button>
+        <button class="button" type="button" onclick="validacao()">
+          Enviar
+        </button>
+      </form>
+    </fieldset>
+    <footer>Lembrando que Essas informações Do login Não vão para um Banco de Dados.</footer>
+    
+    <script src="js/login.js"></script>
+  </body>
+</html>

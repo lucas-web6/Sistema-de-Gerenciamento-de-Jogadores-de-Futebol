@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="https://getbootstrap.com/docs/5.3/content/tables/">
+    <link rel="stylesheet" href="../css/dashboard.css" />
+  </head>
+  <body>
+    <h3>Football Manager</h3>
+    
+    <header>
+      <div id="menuLateral">
+        <button onclick="document.getElementById('menu').style.display = 'block'">
+          Configurações
+        </button>
+
+        <button type="button" onclick="sair()">
+          Sair
+        </button>
+
+        <div class="menu-botoes">
+          
+          <button onclick="document.getElementById('abaJogadores').style.display = 'block'">
+            + Cadastrar Jogador
+          </button>
+          <button onclick="document.getElementById('abatimes').style.display = 'block'">
+            Times
+          </button>
+        </div>
+      </div> 
+    </header>
+
+    
+    <div id="abaJogadores" class="painel-lateral">
+      <button class="btn-fechar" onclick="this.parentElement.style.display = 'none'">X</button>
+      <h2>Novo Jogador</h2>
+      
+      <form id="formjogador">
+        <div class="campo">
+          <label for="nome">Nome:</label>
+          <input type="text" name="nome" id="nome" placeholder="Nome Completo ou Apelido" required maxlength="30">
+        </div>
+        
+        <div class="campo">
+          <label for="idade">Idade:</label>
+          <input type="number" name="idade" id="idade" placeholder="Idade" required>
+        </div>
+        
+        <div class="campo">
+          <label for="time">Time:</label>
+          <select name="time" id="time">
+            <option value="Palmeiras">Palmeiras</option>
+            <option value="Corinthians">Corinthians</option>
+            <option value="Flamengo">Flamengo</option>
+            <option value="São Paulo">São Paulo</option>
+            <option value="Santos">Santos</option>
+            <option value="Vasco">Vasco</option>
+            <option value="Cruzeiro">Cruzeiro</option>
+            <option value="Atlético - MG">Atlético - MG</option>
+            <option value="Fluminense">Fluminense</option>
+            <option value="Botafogo">Botafogo</option>
+            <option value="Grêmio">Grêmio</option>
+            <option value="Internacional">Internacional</option>
+          </select>
+        </div>
+        
+        <div id="button">
+          <button type="submit">Enviar</button>
+        </div>
+      </form>
+    </div>
+
+    <div id="abatimes" class="painel-lateral">
+      <button class="btn-fechar" onclick="this.parentElement.style.display = 'none'">X</button>
+      <h2>Times</h2>
+  
+      <table class="table">
+  <thead>
+    <tr>
+      <th scope="col">@</th>
+      <th scope="col">Time</th>
+      <th scope="col">Vagas</th>
+      
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">1</th>
+      <td>Palmeiras</td>
+      <td>32</td>
+    
+    </tr>
+    <tr>
+      <th scope="row">2</th>
+      <td>Flamengo</td>
+      <td>20</td>
+      
+    </tr>
+    <tr>
+      <th scope="row">3</th>
+      <td>Corinthians</td>
+      <td>26</td>
+    </tr>
+    <tr>
+
+      <th scope="row">4</th>
+      <td>São Paulo</td>
+      <td>16</td>
+    </tr>
+    <tr>
+      <th scope="row">5</th>
+      <td>Santos</td>
+      <td>19</td>
+    </tr>
+    <tr>
+      <th scope="row">6</th>
+      <td>Vasco</td>
+      <td>14</td>
+    </tr>
+    <tr>
+      <th scope="row">7</th>
+      <td>Cruzeiro</td>
+      <td>18</td>
+    </tr>
+    <tr>
+      <th scope="row">8</th>
+      <td>Atlético - MG</td>
+      <td>21</td>
+    </tr>
+    <tr>
+      <th scope="row">9</th>
+      <td>Fluminense</td>
+      <td>16</td>
+    </tr>
+    <tr>
+      <th scope="row">10</th>
+      <td>Botafogo</td>
+      <td>25</td>
+    </tr>
+    <tr>
+      <th scope="row">11</th>
+      <td>Gremio</td>
+      <td>28</td>
+    </tr>
+    <tr>
+      <th scope="row">12</th>
+      <td>Botafogo</td>
+      <td>29</td>
+    </tr>
+  </tbody>
+</table>
+       <h6>Lembrando que Isso são Dados fictícos</h6>
+    </div>
+
+    <div id="menu">
+      <button onclick="mudarTema()" id="btnTema">
+        🌙 Modo escuro
+      </button>
+      <button onclick="document.getElementById('menu').style.display = 'none'">
+        X
+      </button>
+    </div>
+
+    <div id="outromenu" style="display: none;">
+      <button onclick="document.getElementById('outromenu').style.display = 'none'">
+        X
+      </button>
+    </div>
+
+    
+    <script src="../js/dashboard.js"></script>
+    <script src="../js/jogadores.js"></script>
+  </body>
+</html>
